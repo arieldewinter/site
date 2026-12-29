@@ -63,3 +63,8 @@
 .card-footer {
   background-color: transparent !important;
 }
+
+.IMPORTANT {
+  font-size: 2px;
+  color: white
+}
